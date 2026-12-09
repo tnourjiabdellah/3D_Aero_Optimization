@@ -1,6 +1,5 @@
 # main.py
 
-import pandas as pd
 from simulation import Aircraft3D, FlightSimulator3D
 from config import SIMULATION, AIRCRAFT, ENVIRONMENT
 from optimization_standard import standard_optimization

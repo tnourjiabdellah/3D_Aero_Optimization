@@ -1,6 +1,11 @@
 # 3D Aircraft Trajectory Simulation & Optimization Platform
 
-![Project Visualization](docs/simulation_demo.gif)
+[![CI](https://github.com/tnourjiabdellah/3D_Aero_Optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/tnourjiabdellah/3D_Aero_Optimization/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+
+![3D trajectory visualization](image/newplot.png)
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
@@ -68,14 +73,14 @@ u_g = \sigma_u \sqrt{\frac{2L_u}{\pi V}} \frac{1}{1 + \frac{L_u\omega}{V}}
 ## Installation Guide <a name="installation-guide"></a>
 
 ### Requirements
-- Python 3.8+
-- NVIDIA GPU (recommended for AI optimization)
+- Python 3.10+
+- Optional: `pip install -r requirements-rl.txt` and an NVIDIA GPU if you extend the AI module with real RL training
 - 8GB+ RAM
 
 ### Windows
 ```powershell
 # Clone repository
-git clone https://github.com/yourusername/3D_Aero_Optimization.git
+git clone https://github.com/tnourjiabdellah/3D_Aero_Optimization.git
 cd 3D_Aero_Optimization
 
 # Create virtual environment
@@ -89,7 +94,7 @@ pip install -r requirements.txt
 ### Linux
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/3D_Aero_Optimization.git
+git clone https://github.com/tnourjiabdellah/3D_Aero_Optimization.git
 cd 3D_Aero_Optimization
 
 # Create virtual environment
@@ -119,8 +124,8 @@ streamlit run visualization.py
 ### Key Commands
 | Command | Description |
 |---------|-------------|
-| `python main.py --wind 25` | Set wind speed to 25 m/s |
-| `streamlit run visualization.py -- --log_level debug` | Debug mode visualization |
+| Edit `ENVIRONMENT["wind"]` in `config.py` | Change the wind and turbulence scenario |
+| `streamlit run visualization.py --logger.level=debug` | Debug mode visualization |
 
 ## Script Documentation <a name="script-documentation"></a>
 

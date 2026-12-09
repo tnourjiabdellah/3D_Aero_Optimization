@@ -1,0 +1,4 @@
+# Optional: only needed if you extend the AI module with real RL training
+-r requirements.txt
+tensorflow
+stable-baselines3
